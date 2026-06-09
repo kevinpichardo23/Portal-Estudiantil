@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universidad Tecnológica Nacional del Este - UTNE | Portal de Gestión</title>
+    <!-- El enlace a style.css está preparado para la entrega final -->
+    <link rel="stylesheet" href="style.css">
+    
+        <!-- Estilos en archivo externo: style.css -->
+<base target="_blank">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo-area">
+                <img src="img/logo.png" alt="Logo UTNE" style="width:65px;height:65px;border-radius:0;object-fit:contain;">
+                <div class="brand-text">
+                    <div class="brand-acronym">UTNE</div>
+                    <div class="brand-fullname">Universidad Tecnológica<br>Nacional del Este</div>
+                </div>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span><span></span><span></span>
+            </label>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#docentes">Docentes</a></li>
+                    <li><a href="#estudiantes">Estudiantes</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#inscripcion" class="btn-nav">Inscripción</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <div class="hero">
+                <article class="hero-text">
+                    <span class="section-subtitle">Educación de Nivel Superior</span>
+                    <h1>Codifica tu futuro <span>profesional.</span></h1>
+                    <p>Formamos líderes íntegros y altamente capacitados. Prepárate para dominar los retos tecnológicos de la nueva era digital con nuestra metodología inmersiva 100% práctica.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#inscripcion" class="btn-primary">Aplica Hoy</a>
+                        <a href="#cursos" class="btn-secondary">Ver Programas</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item"><h4>20+</h4><span>Años Exp.</span></div>
+                        <div class="stat-item"><h4>95%</h4><span>Empleabilidad</span></div>
+                        <div class="stat-item"><h4>5K+</h4><span>Egresados</span></div>
+                    </div>
+                </article>
+                <aside class="hero-visuals">
+                    <div class="main-img-container">
+                        <!-- IMAGEN EN LÍNEA: URL de Unsplash (Alta Calidad) -->
+                        <img src="img/hero-universidad.jpg" alt="Campus Universitario" onerror="this.src='https://placehold.co/800x1000/0F4C81/FFFFFF?text=Campus+Universitario'">
+                    </div>
+                    <div class="floating-card">
+                        <h4>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--light-blue)"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM3.66 9l8.34-4.55L20.34 9l-8.34 4.55L3.66 9zM2 14.83l9.04 4.93L20 14.84v2.09l-8.96 4.88L2 16.92v-2.09z"/></svg>
+                            Inscripciones Abiertas
+                        </h4>
+                        <p>Inicia tu proceso de admisión para el próximo cuatrimestre. Cupos limitados.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <div class="institucional-cards">
+            <div class="inst-card">
+                <div class="inst-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                <h3 style="color:var(--primary-dark); font-size:1.8rem; margin-bottom:1rem; font-weight: 900;">Nuestra Misión</h3>
+                <p style="color:var(--muted-text); font-size:1.05rem; line-height: 1.7;">Brindar educación técnica y tecnológica de excelencia, fomentando el pensamiento crítico, la investigación aplicada y el desarrollo de soluciones informáticas sustentables para la sociedad global.</p>
+            </div>
+            <div class="inst-card">
+                <div class="inst-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+                </div>
+                <h3 style="color:var(--primary-dark); font-size:1.8rem; margin-bottom:1rem; font-weight: 900;">Nuestra Visión</h3>
+                <p style="color:var(--muted-text); font-size:1.05rem; line-height: 1.7;">Consolidarnos como la institución educativa líder en formación tecnológica de vanguardia, destacando por nuestra moderna infraestructura, innovación constante y excepcional calidad académica.</p>
+            </div>
+        </div>
+
+        <section id="docentes" class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Cuerpo Académico</span>
+                <h2 class="section-title">Aprende de los Expertos</h2>
+            </div>
+            
+            <div class="docentes-layout">
+                <div class="docentes-images">
+                    <!-- IMAGEN EN LÍNEA: Unsplash -->
+                    <img src="img/docentes.jpg" alt="Profesor dictando clase" class="docentes-img-main" onerror="this.src='https://placehold.co/800x900/E2E8F0/64748B?text=Profesores'">
+                </div>
+                <div class="docentes-content">
+                    <h3 style="font-size: 2.2rem; color: var(--primary-dark); margin-bottom: 1.5rem; font-weight: 900; line-height: 1.2;">Maestría comprobada en la industria tecnológica.</h3>
+                    <p style="color: var(--muted-text); font-size: 1.15rem; line-height: 1.8;">Nuestro claustro está formado por profesionales activos en empresas tecnológicas de primer nivel, garantizando que el conocimiento transmitido esté siempre alineado con las exigencias reales del mercado.</p>
+                    
+                    <div class="feature-list">
+                        <div class="feature-box">
+                            <h4>Funciones Clave</h4>
+                            <ul>
+                                <li>Cátedras teórico-prácticas.</li>
+                                <li>Evaluación por competencias.</li>
+                                <li>Creación de laboratorios.</li>
+                                <li>Mentoría de proyectos.</li>
+                            </ul>
+                        </div>
+                        <div class="feature-box">
+                            <h4>Nuestros Beneficios</h4>
+                            <ul>
+                                <li>Certificaciones internacionales.</li>
+                                <li>Aulas inteligentes.</li>
+                                <li>Investigación financiada.</li>
+                                <li>Crecimiento escalafonario.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="estudiantes">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Vida Universitaria</span>
+                    <h2 class="section-title">Experiencia Estudiantil</h2>
+                    <p style="color: var(--muted-text); margin-top: 1.5rem; font-size: 1.2rem; max-width: 600px; margin-left: auto; margin-right: auto;">El campus de la Universidad Tecnológica Nacional del Este - UTNE está diseñado para potenciar tu talento, crear networking y fomentar la innovación pura.</p>
+                </div>
+                
+                <div class="estudiantes-banner">
+                    <!-- IMAGEN EN LÍNEA: Unsplash -->
+                    <img src="img/estudiantes-banner.jpg" alt="Estudiantes en el Campus" onerror="this.src='https://placehold.co/1200x400/0F4C81/FFFFFF?text=Campus'">
+                </div>
+                
+                <div class="servicios-grid">
+                    <article class="servicio-card">
+                        <div class="svc-icon-wrapper">
+                            <svg viewBox="0 0 24 24"><path d="M21 4H7a2 2 0 00-2 2v12a2 2 0 002 2h14a1 1 0 001-1V5a1 1 0 00-1-1zm-1 13H7V6h13v11zM3 6v14a2 2 0 002 2h14v-2H5V6H3z"/></svg>
+                        </div>
+                        <h3 style="color: var(--primary-dark); margin-bottom: 1rem; font-size: 1.4rem; font-weight: 900;">Recursos Académicos</h3>
+                        <p style="color: var(--muted-text);">Acceso ilimitado a nuestra biblioteca digital con más de 10,000 títulos técnicos, repositorios de código y plataformas e-learning.</p>
+                    </article>
+                    
+                    <article class="servicio-card">
+                        <div class="svc-icon-wrapper">
+                            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+                        </div>
+                        <h3 style="color: var(--primary-dark); margin-bottom: 1rem; font-size: 1.4rem; font-weight: 900;">Bienestar Integral</h3>
+                        <p style="color: var(--muted-text);">Programas de orientación psicológica, ferias de empleabilidad conectadas con empresas Tech y asesoría vocacional personalizada.</p>
+                    </article>
+
+                    <article class="servicio-card">
+                        <div class="svc-icon-wrapper">
+                            <svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+                        </div>
+                        <h3 style="color: var(--primary-dark); margin-bottom: 1rem; font-size: 1.4rem; font-weight: 900;">Clubs de Innovación</h3>
+                        <p style="color: var(--muted-text);">Participa activamente en laboratorios de robótica, hackathons semestrales, equipos de e-sports e incubadoras de startups.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="cursos" class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Catálogo de Programas</span>
+                <h2 class="section-title">Especializaciones Tech</h2>
+            </div>
+            
+            <div class="cursos-grid">
+                <!-- Curso 1 -->
+                <article class="curso-card">
+                    <div class="curso-img-box">
+                        <span class="curso-badge">Virtual</span>
+                        <img src="img/curso-programacion.jpg" alt="Programación Web" onerror="this.src='https://placehold.co/600x400/e8f1fc/0F4C81?text=Prog.+Web'">
+                    </div>
+                    <div class="curso-body">
+                        <h3 class="curso-title">Ingeniería Web Full-Stack</h3>
+                        <p class="curso-desc">Domina las tecnologías front-end (React, HTML5, CSS3) y back-end (Node.js, Python) estructurando bases de datos robustas y escalables.</p>
+                        <div class="curso-footer">
+                            <span style="display: flex; align-items:center; gap:5px;"><svg style="width:18px;fill:var(--light-blue);" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 6 Meses</span>
+                            <span>Certificación Técnica</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Curso 2 -->
+                <article class="curso-card">
+                    <div class="curso-img-box">
+                        <span class="curso-badge">Presencial</span>
+                        <img src="img/curso-administracion.jpg" alt="Diseño de Sistemas" onerror="this.src='https://placehold.co/600x400/e8f1fc/0F4C81?text=Sistemas'">
+                    </div>
+                    <div class="curso-body">
+                        <h3 class="curso-title">Arquitectura de Sistemas</h3>
+                        <p class="curso-desc">Aprende a analizar requerimientos empresariales complejos y aplicar patrones de diseño UML para construir infraestructuras de software.</p>
+                        <div class="curso-footer">
+                            <span style="display: flex; align-items:center; gap:5px;"><svg style="width:18px;fill:var(--light-blue);" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 8 Meses</span>
+                            <span>Diplomado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Curso 3 -->
+                <article class="curso-card">
+                    <div class="curso-img-box">
+                        <span class="curso-badge">Híbrido</span>
+                        <img src="img/curso-desarrollo.jpg" alt="Base de Datos" onerror="this.src='https://placehold.co/600x400/e8f1fc/0F4C81?text=Data'">
+                    </div>
+                    <div class="curso-body">
+                        <h3 class="curso-title">Ciencia e Ing. de Datos</h3>
+                        <p class="curso-desc">Gestión avanzada de bases de datos relacionales (PostgreSQL) y NoSQL (MongoDB), optimización de consultas y Big Data.</p>
+                        <div class="curso-footer">
+                            <span style="display: flex; align-items:center; gap:5px;"><svg style="width:18px;fill:var(--light-blue);" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 5 Meses</span>
+                            <span>Certificación Técnica</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Curso 4 -->
+                <article class="curso-card">
+                    <div class="curso-img-box">
+                        <span class="curso-badge">Presencial</span>
+                        <img src="img/curso-redes.jpg" alt="Redes" onerror="this.src='https://placehold.co/600x400/e8f1fc/0F4C81?text=Redes'">
+                    </div>
+                    <div class="curso-body">
+                        <h3 class="curso-title">Redes y Ciberseguridad</h3>
+                        <p class="curso-desc">Implementación de redes empresariales (Cisco), configuración de enrutadores y protocolos de seguridad contra ataques informáticos.</p>
+                        <div class="curso-footer">
+                            <span style="display: flex; align-items:center; gap:5px;"><svg style="width:18px;fill:var(--light-blue);" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 6 Meses</span>
+                            <span>Especialidad</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Curso 5 -->
+                <article class="curso-card">
+                    <div class="curso-img-box">
+                        <span class="curso-badge">Virtual</span>
+                        <img src="img/curso-movil.jpg" alt="Programación Móvil" onerror="this.src='https://placehold.co/600x400/e8f1fc/0F4C81?text=Movil'">
+                    </div>
+                    <div class="curso-body">
+                        <h3 class="curso-title">Desarrollo App Móvil</h3>
+                        <p class="curso-desc">Creación de aplicaciones nativas y multiplataforma (Flutter, React Native) orientadas a experiencias de usuario modernas.</p>
+                        <div class="curso-footer">
+                            <span style="display: flex; align-items:center; gap:5px;"><svg style="width:18px;fill:var(--light-blue);" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 7 Meses</span>
+                            <span>Certificación Técnica</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Curso 6 -->
+                <article class="curso-card">
+                    <div class="curso-img-box">
+                        <span class="curso-badge">Híbrido</span>
+                        <img src="img/curso-oficina.jpg" alt="Ofimática" onerror="this.src='https://placehold.co/600x400/e8f1fc/0F4C81?text=Ofimatica'">
+                    </div>
+                    <div class="curso-body">
+                        <h3 class="curso-title">Productividad Empresarial</h3>
+                        <p class="curso-desc">Manejo avanzado de suites ofimáticas, automatización de tareas con macros en hojas de cálculo y gestión eficiente en la nube.</p>
+                        <div class="curso-footer">
+                            <span style="display: flex; align-items:center; gap:5px;"><svg style="width:18px;fill:var(--light-blue);" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg> 3 Meses</span>
+                            <span>Curso Corto</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="inscripcion" class="container" style="width: 100%; max-width: 100%; padding-bottom: 8rem;">
+            <!-- Separador SVG Curvo -->
+            <svg style="position: absolute; top: 0; left: 0; width: 100%; transform: translateY(-99%);" viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#072a48" fill-opacity="1" d="M0,64L80,64C160,64,320,64,480,74.7C640,85,800,107,960,101.3C1120,96,1280,64,1360,48L1440,32L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path></svg>
+            
+            <div class="section-header" style="position: relative; z-index: 2;">
+                <span class="section-subtitle" style="color: var(--primary-dark);">Admisiones 2026</span>
+                <h2 class="section-title" style="color: var(--white);">Aplica Ahora</h2>
+                <p style="color: rgba(255,255,255,0.7); margin-top: 1rem; font-size: 1.1rem;">Completa este formulario y nuestro departamento de admisiones procesará tu solicitud en menos de 24 horas.</p>
+            </div>
+
+            <div class="form-wrapper">
+                <form action="#" method="POST">
+                    <div class="form-grid">
+                        
+                        <!-- Floating Labels (Sin Placeholder visible para el efecto) -->
+                        <div class="form-floating">
+                            <input type="text" id="nombre" name="nombre" class="form-control" placeholder=" " required maxlength="50">
+                            <label for="nombre">Nombre Completo</label>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="text" id="apellido" name="apellido" class="form-control" placeholder=" " required maxlength="50">
+                            <label for="apellido">Apellidos</label>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="text" id="cedula" name="cedula" class="form-control" placeholder=" " required maxlength="20">
+                            <label for="cedula">Documento de Identidad</label>
+                        </div>
+
+                        <div class="form-group-static">
+                            <label for="fecha-nac">Fecha de Nacimiento</label>
+                            <input type="date" id="fecha-nac" name="fecha_nacimiento" class="form-control" style="padding: 1rem 1.2rem;" required>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="email" id="correo" name="correo" class="form-control" placeholder=" " required maxlength="100">
+                            <label for="correo">Correo Electrónico</label>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="tel" id="telefono" name="telefono" class="form-control" placeholder=" " required maxlength="15">
+                            <label for="telefono">Teléfono Celular</label>
+                        </div>
+
+                        <div class="form-floating">
+                            <input type="number" id="edad" name="edad" class="form-control" placeholder=" " min="15" max="80" required>
+                            <label for="edad">Edad</label>
+                        </div>
+
+                        <div class="form-floating full">
+                            <input type="text" id="direccion" name="direccion" class="form-control" placeholder=" " required maxlength="150">
+                            <label for="direccion">Dirección Residencial Completa</label>
+                        </div>
+
+                        <div class="form-group-static full">
+                            <label for="curso">Programa Académico de Interés</label>
+                            <select id="curso" name="curso" class="form-control" required>
+                                <option value="" disabled selected>Selecciona una especialidad...</option>
+                                <option value="web">Ingeniería Web Full-Stack</option>
+                                <option value="sistemas">Arquitectura de Sistemas</option>
+                                <option value="bd">Ciencia e Ingeniería de Datos</option>
+                                <option value="redes">Redes y Ciberseguridad</option>
+                                <option value="movil">Desarrollo de Apps Móviles</option>
+                                <option value="ofimatica">Productividad Empresarial</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group-static">
+                            <label>Modalidad de Estudio</label>
+                            <div class="custom-radio-group">
+                                <label class="custom-radio">
+                                    <input type="radio" name="modalidad" value="presencial" required>
+                                    <span class="checkmark-radio"></span> Presencial
+                                </label>
+                                <label class="custom-radio">
+                                    <input type="radio" name="modalidad" value="virtual">
+                                    <span class="checkmark-radio"></span> Virtual
+                                </label>
+                                <label class="custom-radio">
+                                    <input type="radio" name="modalidad" value="hibrido">
+                                    <span class="checkmark-radio"></span> Híbrido
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group-static">
+                            <label>Género Legal</label>
+                            <div class="custom-radio-group">
+                                <label class="custom-radio">
+                                    <input type="radio" name="sexo" value="m" required>
+                                    <span class="checkmark-radio"></span> M
+                                </label>
+                                <label class="custom-radio">
+                                    <input type="radio" name="sexo" value="f">
+                                    <span class="checkmark-radio"></span> F
+                                </label>
+                                <label class="custom-radio">
+                                    <input type="radio" name="sexo" value="o">
+                                    <span class="checkmark-radio"></span> Otro
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-floating full">
+                            <textarea id="comentarios" name="comentarios" class="form-control" placeholder=" " style="min-height: 120px; resize: vertical; padding-top: 2rem;" maxlength="300"></textarea>
+                            <label for="comentarios">¿Tienes preguntas adicionales? (Opcional)</label>
+                        </div>
+
+                        <div class="form-group-static full" style="padding-top: 1.5rem;">
+                            <label class="custom-checkbox">
+                                <input type="checkbox" id="terminos" name="terminos" required>
+                                <span class="checkmark-box"></span> 
+                                <span style="font-size: 0.95rem; font-weight: normal;">Confirmo que mis datos son correctos y acepto las políticas de privacidad institucional.</span>
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <div class="form-actions" style="margin-top: 3rem; display: flex; gap: 1.5rem;">
+                        <button type="reset" class="btn-reset">Restablecer Formulario</button>
+                        <button type="submit" class="btn-submit">Enviar Solicitud Oficial</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="contacto" class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-subtitle" style="background: rgba(255,255,255,0.1); color: var(--light-blue);">Atención al Aspirante</span>
+                    <h2 class="section-title" style="color: var(--white); margin-bottom: 3rem;">Hablemos.</h2>
+                    
+                    <div class="c-item">
+                        <div class="c-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+                        <div class="c-text">
+                            <h4>Campus Principal</h4>
+                            <p>Av. Tecnológica #123, Distrito de Innovación, Edificio B.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="c-item">
+                        <div class="c-icon"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
+                        <div class="c-text">
+                            <h4>Línea Directa</h4>
+                            <p>+1 (809) 555-0199<br><span style="font-size: 0.8rem; opacity: 0.6;">Lunes a Sábado: 8AM - 6PM</span></p>
+                        </div>
+                    </div>
+
+                    <div class="c-item">
+                        <div class="c-icon"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+                        <div class="c-text">
+                            <h4>Correo Institucional</h4>
+                            <p>admisiones@utne.edu.do</p>
+                        </div>
+                    </div>
+
+
+                    <!-- Horario de Atención -->
+                    <div class="c-item">
+                        <div class="c-icon"><svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg></div>
+                        <div class="c-text">
+                            <h4>Horario de Atención</h4>
+                            <p>Lunes a Viernes: 8:00 AM – 6:00 PM<br>Sábados: 8:00 AM – 12:00 PM<br><span style="font-size:0.85rem;opacity:0.5;">Domingos y feriados: cerrado</span></p>
+                        </div>
+                    </div>
+
+                    <div class="social-row">
+                        <a href="#facebook" class="social-btn" title="Facebook"><svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 2h-2.5A3.5 3.5 0 0 0 12 8.5V11h-2v3h2v7h3v-7h3v-3h-3V9a1 1 0 0 1 1-1h2V5z"/></svg></a>
+                        <a href="#instagram" class="social-btn" title="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg></a>
+                        <a href="#x" class="social-btn" title="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15138.30458694858!2d-69.931212!3d18.452664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ea562095f9c1b3f%3A0xc3ab285b7cc6a665!2sSanto%20Domingo%2C%20Dominican%20Republic!5e0!3m2!1sen!2sus!4v1716300000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0; min-height: 400px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <!-- Fila principal: info compacta en una línea -->
+            <div class="footer-main-row">
+                <!-- Nombre + descripción -->
+                <div class="footer-brand">
+                    <strong>Universidad Tecnológica Nacional del Este <span>- UTNE</span></strong>
+                    <p>Av. Tecnológica #123 &nbsp;|&nbsp; +1 (809) 555-0199 &nbsp;|&nbsp; admisiones@utne.edu.do</p>
+                    <p>Lunes–Viernes: 8:00 AM – 6:00 PM &nbsp;|&nbsp; Sábados: 8:00 AM – 12:00 PM</p>
+                </div>
+                <!-- Redes sociales -->
+                <div class="footer-social">
+                    <a href="#facebook" class="social-btn" title="Facebook"><svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 2h-2.5A3.5 3.5 0 0 0 12 8.5V11h-2v3h2v7h3v-7h3v-3h-3V9a1 1 0 0 1 1-1h2V5z"/></svg></a>
+                    <a href="#instagram" class="social-btn" title="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg></a>
+                    <a href="#x" class="social-btn" title="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-line"></div>
+            <p class="footer-copy">&copy; 2026 Todos los derechos reservados &mdash; Universidad Tecnológica Nacional del Este (UTNE). Proyecto Académico de Grado realizado por Kevin Alexander Pichardo Vásquez.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
